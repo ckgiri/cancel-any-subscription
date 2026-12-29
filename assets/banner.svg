@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Cancel Any Subscription">
+<rect width="1200" height="300" rx="16" fill="#1d2b2a"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="64" y="118" font-size="62" font-weight="700" fill="#ffffff">Cancel Any</text>
+<text x="64" y="188" font-size="62" font-weight="700" fill="#ffffff">Subscription</text>
+<text x="66" y="236" font-size="26" fill="#bcd0cc">103 services, step by step</text>
+<rect x="690" y="40" width="446" height="220" rx="16" fill="#ffffff"/>
+<text x="722" y="90" font-size="24" font-weight="600" fill="#1d2b2a">Are you sure you want to leave?</text>
+<rect x="722" y="116" width="382" height="54" rx="10" fill="#e4eae9"/><text x="913" y="151" font-size="22" text-anchor="middle" fill="#5b6b69">Keep paying</text>
+<rect x="722" y="184" width="382" height="54" rx="10" fill="#ff7a59"/><text x="913" y="219" font-size="22" font-weight="700" text-anchor="middle" fill="#1d2b2a">Yes, cancel it</text>
+</g></svg>
