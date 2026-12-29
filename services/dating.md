@@ -2,7 +2,7 @@
 
 [Back to the start](../README.md)
 
-The steps are for people who subscribed on the company's own website. If Apple, Google or someone else charges you, [cancel there](../README.md#step-1-find-out-who-charges-you).
+The steps are for people who subscribed on the company's own website. If Apple, Google or someone else charges you, [cancel there](../README.md#who-charges-me).
 
 **On this page:** [Bumble](#bumble) · [Feeld Majestic](#feeld-majestic) · [Grindr](#grindr) · [Hinge](#hinge) · [Match](#match) · [Tinder](#tinder)
 
@@ -18,7 +18,7 @@ The steps are for people who subscribed on the company's own website. If Apple, 
 
 ## Feeld Majestic
 
-**How:** Cancel with [Apple or Google](../README.md#step-1-find-out-who-charges-you).
+**How:** Cancel with [Apple or Google](../README.md#who-charges-me).
 
 **Watch out:** **Privacy:** your private photos become visible to everyone. Remove them first.
 
@@ -26,7 +26,7 @@ The steps are for people who subscribed on the company's own website. If Apple, 
 
 ## Grindr
 
-**How:** Cancel with [Apple or Google](../README.md#step-1-find-out-who-charges-you).
+**How:** Cancel with [Apple or Google](../README.md#who-charges-me).
 
 **After that:** It works until the billing period ends.
 

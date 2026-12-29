@@ -2,7 +2,7 @@
 
 [Back to the start](../README.md)
 
-The steps are for people who subscribed on the company's own website. If Apple, Google or someone else charges you, [cancel there](../README.md#step-1-find-out-who-charges-you).
+The steps are for people who subscribed on the company's own website. If Apple, Google or someone else charges you, [cancel there](../README.md#who-charges-me).
 
 **On this page:** [Adobe](#adobe) · [Artlist](#artlist) · [Canva](#canva) · [Creative Fabrica](#creative-fabrica) · [Envato](#envato) · [Epidemic Sound](#epidemic-sound) · [Picsart](#picsart)
 

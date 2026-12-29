@@ -2,7 +2,7 @@
 
 [Back to the start](../README.md)
 
-The steps are for people who subscribed on the company's own website. If Apple, Google or someone else charges you, [cancel there](../README.md#step-1-find-out-who-charges-you).
+The steps are for people who subscribed on the company's own website. If Apple, Google or someone else charges you, [cancel there](../README.md#who-charges-me).
 
 **On this page:** [Backblaze](#backblaze) · [Dropbox](#dropbox) · [Evernote](#evernote) · [Fiverr Seller Plus](#fiverr-seller-plus) · [GitHub Pro](#github-pro) · [Google One](#google-one) · [Grammarly](#grammarly) · [IFTTT](#ifttt) · [LinkedIn Premium](#linkedin-premium) · [Microsoft 365](#microsoft-365) · [Notion](#notion) · [Setapp](#setapp) · [Shopify](#shopify) · [Squarespace](#squarespace) · [Upwork Freelancer Plus](#upwork-freelancer-plus) · [Vimeo](#vimeo) · [Zoom](#zoom)
 

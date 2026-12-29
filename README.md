@@ -10,18 +10,37 @@
   <a href="https://github.com/ckgiri/cancel-any-subscription/stargazers"><img src="https://img.shields.io/github/stars/ckgiri/cancel-any-subscription?style=social" alt="GitHub stars"></a>
 </p>
 
-| I want to cancel | Something is wrong | I want to save money |
-|:---:|:---:|:---:|
-| **[Find your service](#step-2-find-your-service)** | **[They still charge me](#they-still-charge-me)** | **[Find forgotten subscriptions](#find-subscriptions-you-forgot)** |
-| **[Who charges me?](#step-1-find-out-who-charges-you)** | **[There is no cancel button](#there-is-no-cancel-button)** | **[Free trials](#free-trials)** |
+## Three steps
 
-> **Deleting the app does not cancel the subscription.** This is the most common mistake. Many of the services here say so on their own help pages.
+1. **Find your service** in the [popular list](#popular-services) or in [all 103 services](#all-103-services).
+2. **Follow the steps to the very end.** Sites often show an offer or a survey first. Keep going until you see an end date or the word "cancelled".
+3. **Take a screenshot** and wait for the email. That is your proof.
 
----
+> **Deleting the app does not cancel the subscription.** You will still be charged.
 
-## Step 1: Find out who charges you
+Something is not working? **[There is no cancel button](help/problems.md#there-is-no-cancel-button)** · **[They still charge me](help/problems.md#they-still-charge-me)** · **[A message you can copy](help/problems.md#a-message-you-can-copy)**
 
-You have to cancel in the place where you first paid. Look at your bank statement or the receipt in your email.
+## Popular services
+
+These steps work if you signed up on the service's own website. If you pay through Apple or Google, see [who charges me](#who-charges-me).
+
+| Service | How to cancel | Good to know |
+|---|---|---|
+| [Netflix](services/tv.md#netflix) | Open the [cancel page](https://www.netflix.com/cancelplan) → Finish Cancellation | You can watch until the month you paid for ends |
+| [Amazon Prime](services/tv.md#amazon-prime) | Open the [help page](https://www.amazon.com/gp/help/customer/display.html?nodeId=GTJQ7QZY7QL2HK4Y) → Cancel Your Prime Membership | Not used since the last charge? You can get that payment back |
+| [Spotify](services/music.md#spotify) | [Manage your plan](https://www.spotify.com/account/subscription/manage/) → Cancel subscription | Your playlists stay |
+| [YouTube Premium](services/tv.md#youtube-premium-and-music) | [Paid memberships](https://www.youtube.com/paid_memberships) → Manage membership → Deactivate | It asks for a reason. Keep going until "Yes, cancel" |
+| [Disney+](services/tv.md#disney) | Log in → Profile → Account → your subscription → Cancel Subscription | You can watch until the paid time ends |
+| [ChatGPT](services/ai.md#chatgpt) | [Log in](https://chatgpt.com) → Settings → Billing → Cancel plan | Do it at least 24 hours before the next payment |
+| [Microsoft 365](services/work.md#microsoft-365) | [Services page](https://account.microsoft.com/services/microsoft365) → Cancel subscription | Save your files first. You keep only 5 GB of storage |
+| [Canva](services/creative.md#canva) | Settings → Billing → Cancel plan → Continue cancellation | No email from them? Then try again |
+| [Adobe](services/creative.md#adobe) | Your account → Manage plan → Cancel your plan | **Read the fee first.** Leaving a yearly plan early can cost half of the months left |
+| [PlayStation Plus](services/games.md#playstation-plus) | [Account Management](https://www.playstation.com/acct/management) → Subscription → Cancel Subscription | You lose the monthly games you claimed |
+
+## Who charges me?
+
+
+Look at the receipt in your email or at your bank statement. Then cancel in that place.
 
 | The receipt is from | Cancel here |
 |---|---|
@@ -30,38 +49,44 @@ You have to cancel in the place where you first paid. Look at your bank statemen
 | **PayPal** | Settings → Payments → automatic payments → the company → cancel. Then cancel with the company too. [Help](https://www.paypal.com/us/cshelp/article/what-is-an-automatic-payment-and-how-do-i-update-or-cancel-one-help240) |
 | **PlayStation** | [Account Management](https://www.playstation.com/acct/management) → Subscription → Cancel. [Help](https://www.playstation.com/en-us/support/store/cancel-ps-store-subscription/) |
 | **Your phone, internet or TV company** | Your account with that company |
-| **The service itself** | Go to step 2 |
+| **The service itself** | [Find it in the list](#all-103-services) |
 
-## Step 2: Find your service
+## All 103 services
 
-Press <kbd>Ctrl</kbd> + <kbd>F</kbd> (<kbd>⌘</kbd> + <kbd>F</kbd> on a Mac) and type the name.
+Pick the first letter, or press <kbd>Ctrl</kbd> + <kbd>F</kbd> (<kbd>⌘</kbd> + <kbd>F</kbd> on a Mac) and type the name.
 
-| Group | Services |
-|---|---|
-| **[TV, films and sport](services/tv.md)** | [Amazon Prime](services/tv.md#amazon-prime), [BritBox](services/tv.md#britbox), [DAZN](services/tv.md#dazn), [Disney+](services/tv.md#disney), [Fubo](services/tv.md#fubo), [HBO Max](services/tv.md#hbo-max), [Hulu](services/tv.md#hulu), [Netflix](services/tv.md#netflix), [NFL+](services/tv.md#nfl), [NOW (UK)](services/tv.md#now-uk), [Paramount+](services/tv.md#paramount), [Twitch](services/tv.md#twitch), [Viki Pass](services/tv.md#viki-pass), [YouTube Premium and Music](services/tv.md#youtube-premium-and-music) |
-| **[Music](services/music.md)** | [Deezer](services/music.md#deezer), [SoundCloud](services/music.md#soundcloud), [Spotify](services/music.md#spotify), [Tidal](services/music.md#tidal), [Yousician](services/music.md#yousician) |
-| **[News, books and creators](services/reading.md)** | [Everand](services/reading.md#everand), [Kobo Plus](services/reading.md#kobo-plus), [Letterboxd](services/reading.md#letterboxd), [Medium](services/reading.md#medium), [Patreon](services/reading.md#patreon), [Scribd](services/reading.md#scribd), [Substack](services/reading.md#substack), [Washington Post](services/reading.md#washington-post) |
-| **[AI tools](services/ai.md)** | [ChatGPT](services/ai.md#chatgpt), [Claude](services/ai.md#claude), [Grok](services/ai.md#grok), [Midjourney](services/ai.md#midjourney), [Perplexity Pro](services/ai.md#perplexity-pro) |
-| **[Work, storage and websites](services/work.md)** | [Backblaze](services/work.md#backblaze), [Dropbox](services/work.md#dropbox), [Evernote](services/work.md#evernote), [Fiverr Seller Plus](services/work.md#fiverr-seller-plus), [GitHub Pro](services/work.md#github-pro), [Google One](services/work.md#google-one), [Grammarly](services/work.md#grammarly), [IFTTT](services/work.md#ifttt), [LinkedIn Premium](services/work.md#linkedin-premium), [Microsoft 365](services/work.md#microsoft-365), [Notion](services/work.md#notion), [Setapp](services/work.md#setapp), [Shopify](services/work.md#shopify), [Squarespace](services/work.md#squarespace), [Upwork Freelancer Plus](services/work.md#upwork-freelancer-plus), [Vimeo](services/work.md#vimeo), [Zoom](services/work.md#zoom) |
-| **[VPN, antivirus and passwords](services/security.md)** | [CyberGhost](services/security.md#cyberghost), [Dashlane](services/security.md#dashlane), [IPVanish](services/security.md#ipvanish), [Malwarebytes](services/security.md#malwarebytes), [NordPass](services/security.md#nordpass), [NordVPN](services/security.md#nordvpn), [Norton](services/security.md#norton), [Private Internet Access](services/security.md#private-internet-access), [Proton](services/security.md#proton), [Surfshark](services/security.md#surfshark), [TunnelBear](services/security.md#tunnelbear) |
-| **[Design, photo and stock files](services/creative.md)** | [Adobe](services/creative.md#adobe), [Artlist](services/creative.md#artlist), [Canva](services/creative.md#canva), [Creative Fabrica](services/creative.md#creative-fabrica), [Envato](services/creative.md#envato), [Epidemic Sound](services/creative.md#epidemic-sound), [Picsart](services/creative.md#picsart) |
-| **[Learning](services/learning.md)** | [Babbel](services/learning.md#babbel), [Busuu](services/learning.md#busuu), [Codecademy](services/learning.md#codecademy), [Duolingo](services/learning.md#duolingo), [Memrise](services/learning.md#memrise), [Quizlet](services/learning.md#quizlet), [Skillshare (bought in the app)](services/learning.md#skillshare-bought-in-the-app) |
-| **[Health, sport and outdoors](services/health.md)** | [AllTrails](services/health.md#alltrails), [Calm](services/health.md#calm), [ClassPass](services/health.md#classpass), [Fitbod](services/health.md#fitbod), [Flo](services/health.md#flo), [Headspace](services/health.md#headspace), [komoot Premium](services/health.md#komoot-premium), [MyFitnessPal](services/health.md#myfitnesspal), [Sleep Cycle](services/health.md#sleep-cycle), [Strava](services/health.md#strava) |
-| **[Dating](services/dating.md)** | [Bumble](services/dating.md#bumble), [Feeld Majestic](services/dating.md#feeld-majestic), [Grindr](services/dating.md#grindr), [Hinge](services/dating.md#hinge), [Match](services/dating.md#match), [Tinder](services/dating.md#tinder) |
-| **[Social and chat](services/social.md)** | [Discord Nitro](services/social.md#discord-nitro), [Snapchat+](services/social.md#snapchat), [Telegram Premium](services/social.md#telegram-premium), [X Premium](services/social.md#x-premium) |
-| **[Games](services/games.md)** | [EA Play](services/games.md#ea-play), [Nintendo Switch Online](services/games.md#nintendo-switch-online), [PlayStation Plus](services/games.md#playstation-plus), [Roblox Premium](services/games.md#roblox-premium), [RuneScape](services/games.md#runescape) |
-| **[Shopping, delivery and home](services/home.md)** | [Costco](services/home.md#costco), [Life360](services/home.md#life360), [Ring](services/home.md#ring), [Uber One](services/home.md#uber-one) |
+| | |
+|:---:|---|
+| **A** | [Adobe](services/creative.md#adobe) · [AllTrails](services/health.md#alltrails) · [Amazon Prime](services/tv.md#amazon-prime) · [Artlist](services/creative.md#artlist) |
+| **B** | [Babbel](services/learning.md#babbel) · [Backblaze](services/work.md#backblaze) · [BritBox](services/tv.md#britbox) · [Bumble](services/dating.md#bumble) · [Busuu](services/learning.md#busuu) |
+| **C** | [Calm](services/health.md#calm) · [Canva](services/creative.md#canva) · [ChatGPT](services/ai.md#chatgpt) · [ClassPass](services/health.md#classpass) · [Claude](services/ai.md#claude) · [Codecademy](services/learning.md#codecademy) · [Costco](services/home.md#costco) · [Creative Fabrica](services/creative.md#creative-fabrica) · [CyberGhost](services/security.md#cyberghost) |
+| **D** | [Dashlane](services/security.md#dashlane) · [DAZN](services/tv.md#dazn) · [Deezer](services/music.md#deezer) · [Discord Nitro](services/social.md#discord-nitro) · [Disney+](services/tv.md#disney) · [Dropbox](services/work.md#dropbox) · [Duolingo](services/learning.md#duolingo) |
+| **E** | [EA Play](services/games.md#ea-play) · [Envato](services/creative.md#envato) · [Epidemic Sound](services/creative.md#epidemic-sound) · [Everand](services/reading.md#everand) · [Evernote](services/work.md#evernote) |
+| **F** | [Feeld Majestic](services/dating.md#feeld-majestic) · [Fitbod](services/health.md#fitbod) · [Fiverr Seller Plus](services/work.md#fiverr-seller-plus) · [Flo](services/health.md#flo) · [Fubo](services/tv.md#fubo) |
+| **G** | [GitHub Pro](services/work.md#github-pro) · [Google One](services/work.md#google-one) · [Grammarly](services/work.md#grammarly) · [Grindr](services/dating.md#grindr) · [Grok](services/ai.md#grok) |
+| **H** | [HBO Max](services/tv.md#hbo-max) · [Headspace](services/health.md#headspace) · [Hinge](services/dating.md#hinge) · [Hulu](services/tv.md#hulu) |
+| **I** | [IFTTT](services/work.md#ifttt) · [IPVanish](services/security.md#ipvanish) |
+| **K** | [Kobo Plus](services/reading.md#kobo-plus) · [komoot Premium](services/health.md#komoot-premium) |
+| **L** | [Letterboxd](services/reading.md#letterboxd) · [Life360](services/home.md#life360) · [LinkedIn Premium](services/work.md#linkedin-premium) |
+| **M** | [Malwarebytes](services/security.md#malwarebytes) · [Match](services/dating.md#match) · [Medium](services/reading.md#medium) · [Memrise](services/learning.md#memrise) · [Microsoft 365](services/work.md#microsoft-365) · [Midjourney](services/ai.md#midjourney) · [MyFitnessPal](services/health.md#myfitnesspal) |
+| **N** | [Netflix](services/tv.md#netflix) · [NFL+](services/tv.md#nfl) · [Nintendo Switch Online](services/games.md#nintendo-switch-online) · [NordPass](services/security.md#nordpass) · [NordVPN](services/security.md#nordvpn) · [Norton](services/security.md#norton) · [Notion](services/work.md#notion) · [NOW (UK)](services/tv.md#now-uk) |
+| **P** | [Paramount+](services/tv.md#paramount) · [Patreon](services/reading.md#patreon) · [Perplexity Pro](services/ai.md#perplexity-pro) · [Picsart](services/creative.md#picsart) · [PlayStation Plus](services/games.md#playstation-plus) · [Private Internet Access](services/security.md#private-internet-access) · [Proton](services/security.md#proton) |
+| **Q** | [Quizlet](services/learning.md#quizlet) |
+| **R** | [Ring](services/home.md#ring) · [Roblox Premium](services/games.md#roblox-premium) · [RuneScape](services/games.md#runescape) |
+| **S** | [Scribd](services/reading.md#scribd) · [Setapp](services/work.md#setapp) · [Shopify](services/work.md#shopify) · [Skillshare (bought in the app)](services/learning.md#skillshare-bought-in-the-app) · [Sleep Cycle](services/health.md#sleep-cycle) · [Snapchat+](services/social.md#snapchat) · [SoundCloud](services/music.md#soundcloud) · [Spotify](services/music.md#spotify) · [Squarespace](services/work.md#squarespace) · [Strava](services/health.md#strava) · [Substack](services/reading.md#substack) · [Surfshark](services/security.md#surfshark) |
+| **T** | [Telegram Premium](services/social.md#telegram-premium) · [Tidal](services/music.md#tidal) · [Tinder](services/dating.md#tinder) · [TunnelBear](services/security.md#tunnelbear) · [Twitch](services/tv.md#twitch) |
+| **U** | [Uber One](services/home.md#uber-one) · [Upwork Freelancer Plus](services/work.md#upwork-freelancer-plus) |
+| **V** | [Viki Pass](services/tv.md#viki-pass) · [Vimeo](services/work.md#vimeo) |
+| **W** | [Washington Post](services/reading.md#washington-post) |
+| **X** | [X Premium](services/social.md#x-premium) |
+| **Y** | [Yousician](services/music.md#yousician) · [YouTube Premium and Music](services/tv.md#youtube-premium-and-music) |
+| **Z** | [Zoom](services/work.md#zoom) |
 
-Not here? [Ask for it](https://github.com/ckgiri/cancel-any-subscription/issues/new). Until then, look on the company's website under **Account**, **Billing**, **Plan** or **Membership**.
+Or look by group: [TV, films and sport](services/tv.md) · [Music](services/music.md) · [News, books and creators](services/reading.md) · [AI tools](services/ai.md) · [Work, storage and websites](services/work.md) · [VPN, antivirus and passwords](services/security.md) · [Design, photo and stock files](services/creative.md) · [Learning](services/learning.md) · [Health, sport and outdoors](services/health.md) · [Dating](services/dating.md) · [Social and chat](services/social.md) · [Games](services/games.md) · [Shopping, delivery and home](services/home.md)
 
-## Step 3: Make sure it worked
+Not here? Look on the company's website under **Account**, **Billing**, **Plan** or **Membership**. Then [ask us to add it](https://github.com/ckgiri/cancel-any-subscription/issues/new).
 
-1. **Click to the very end.** Many sites show an offer or a survey first. You are done when you see an end date or the word "cancelled".
-2. **Take a screenshot** of that last page.
-3. **Look for the email.** If none comes, open your account and check again.
-4. **Check your bank** on the next billing date.
-
-## Read this before you cancel these
+## Careful with these
 
 | Service | Why |
 |---|---|
@@ -75,67 +100,14 @@ Not here? [Ask for it](https://github.com/ckgiri/cancel-any-subscription/issues/
 | [Microsoft 365](services/work.md#microsoft-365) | Files over 5 GB may be deleted after 6 months |
 | [Costco](services/home.md#costco) | You have to call or go there |
 
-## Free trials
+## More help
 
-- **Set a reminder for two days before the end.** Apple asks you to cancel a trial at least 24 hours before it ends.
-- **Some trials stop the moment you cancel.** [Spotify](services/music.md#spotify), [Fubo](services/tv.md#fubo), [LinkedIn Premium](services/work.md#linkedin-premium), [Match](services/dating.md#match), [ClassPass](services/health.md#classpass) and [Uber One](services/home.md#uber-one) work this way. Use up what you need, then cancel in time.
-- **Others let you cancel early and still use the rest.** [Calm](services/health.md#calm) is one example. Read the last screen to be sure.
-
-## There is no cancel button
-
-- **Someone else may be charging you.** Go back to [step 1](#step-1-find-out-who-charges-you).
-- **Try a computer.** Some services hide it in the app or do not offer it there at all.
-- **You may be in the wrong account.** Search your email for the receipt and see which address it went to.
-- **It may be cancelled already.** Look for an end date.
-- **Still nothing?** Send them this message and keep a copy:
-
-```text
-Subject: Please cancel my subscription
-
-Hello,
-
-please cancel my subscription and stop all future payments.
-
-Name:
-Email on the account:
-Customer or order number:
-
-Please confirm in writing that it is cancelled and tell me the end date.
-I do not agree to any payment after today's date: [date]
-
-Thank you,
-[name]
-```
-
-## They still charge me
-
-1. **Find your proof.** You need the screenshot or the email from the day you cancelled.
-2. **Write to the company.** Ask for the money back and give them the date you cancelled.
-3. **Tell your bank or card company.** Say you cancelled and no longer allow these payments. Ask to dispute the ones taken after that date.
-4. **Report it** if nobody helps. The places are in the next table.
-
-> Stopping a payment does not always end the contract. If you signed up for 12 months, you may still owe the rest. Cancel with the company as well.
-
-## Your rights
-
-| Where you live | Good to know | Get help |
-|---|---|---|
-| **USA** | The national "click to cancel" rule was thrown out by a court in July 2025, and work on a new one has begun. Older national law and many state laws still protect you. You can [tell your bank to stop automatic payments](https://www.consumerfinance.gov/ask-cfpb/how-do-i-stop-automatic-payments-from-my-bank-account-en-2023/). Banks may charge a fee for that | [Report to the FTC](https://reportfraud.ftc.gov) |
-| **EU** | You usually have 14 days to change your mind about something bought online. Since 19 June 2026, websites must have a button for this. It covers those first days and is not a general cancel button | [Your Europe](https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm) |
-| **UK** | New rules start on 1 January 2027 for contracts made from that day on. If you signed up online, you must be able to leave online. You can already ask your card company to stop a payment, up to the end of the working day before it is due | [Citizens Advice](https://www.citizensadvice.org.uk/debt-and-money/banking/stopping-a-future-payment-on-your-debit-or-credit-card/) |
-| **India** | Your bank or card company must let you withdraw an automatic payment (e-mandate) at any time. Look for "e-mandate", "autopay" or "standing instructions" in the app | [RBI rules](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374) |
-
-This is general information. It is not legal advice.
-
-## Find subscriptions you forgot
-
-It takes about ten minutes.
-
-- [ ] Look at your bank and card statements for the **last 12 months**. Yearly plans only show up once.
-- [ ] Open your [Apple](https://account.apple.com/account/manage/section/subscriptions) and [Google Play](https://play.google.com/store/account/subscriptions) subscription lists.
-- [ ] Check automatic payments in PayPal.
-- [ ] Search your email for "receipt", "renewal", "trial" and "your subscription".
-- [ ] For each one, ask: did I use this in the last month?
+| I want to | Page |
+|---|---|
+| Find subscriptions I forgot about | [Ten minute check](help/save-money.md#find-subscriptions-you-forgot) |
+| Try something free without paying later | [Free trials](help/save-money.md#free-trials) |
+| Get my money back or stop the payments | [They still charge me](help/problems.md#they-still-charge-me) |
+| Know my rights in the USA, EU, UK or India | [Your rights](help/problems.md#your-rights) |
 
 ## Questions people ask
 
@@ -176,16 +148,6 @@ All steps come from the companies' own help pages and were checked on **29 Decem
 Companies move their buttons often. If something looks different, trust the official page and [tell us](https://github.com/ckgiri/cancel-any-subscription/issues/new).
 
 This project has no connection to any of these companies. There are no affiliate links.
-
-<details><summary><b>More sources</b></summary>
-
-- [FTC: free trials and auto-renewals](https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions)
-- [Crowell: what happened to the US click to cancel rule](https://www.crowell.com/en/insights/client-alerts/clicking-all-the-right-boxes-ftc-moves-to-revive-click-to-cancel-rule-following-eighth-circuit-vacatur)
-- [Directive (EU) 2023/2673, the withdrawal button](https://eur-lex.europa.eu/eli/dir/2023/2673/oj/eng)
-- [Legal 500: the new UK subscription rules](https://www.legal500.com/intelligence/united-kingdom/consumer-protection/new-uk-subscription-contracts-regime-ready-to-go-on-1-january-2027)
-- [Citizens Advice: cancelling a service](https://www.citizensadvice.org.uk/consumer/changed-your-mind/cancelling-a-service-youve-arranged/)
-
-</details>
 
 ## Help keep it right
 

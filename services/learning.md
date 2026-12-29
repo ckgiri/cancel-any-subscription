@@ -2,7 +2,7 @@
 
 [Back to the start](../README.md)
 
-The steps are for people who subscribed on the company's own website. If Apple, Google or someone else charges you, [cancel there](../README.md#step-1-find-out-who-charges-you).
+The steps are for people who subscribed on the company's own website. If Apple, Google or someone else charges you, [cancel there](../README.md#who-charges-me).
 
 **On this page:** [Babbel](#babbel) · [Busuu](#busuu) · [Codecademy](#codecademy) · [Duolingo](#duolingo) · [Memrise](#memrise) · [Quizlet](#quizlet) · [Skillshare (bought in the app)](#skillshare-bought-in-the-app)
 
@@ -62,7 +62,7 @@ The steps are for people who subscribed on the company's own website. If Apple, 
 
 ## Skillshare (bought in the app)
 
-**How:** Cancel with [Apple or Google](../README.md#step-1-find-out-who-charges-you).
+**How:** Cancel with [Apple or Google](../README.md#who-charges-me).
 
 **Watch out:** Skillshare cannot cancel it for you. Removing the app does not cancel.
 
