@@ -1,4 +1,4 @@
-# Health, sport and outdoors
+# How to cancel MyFitnessPal, Calm, Strava and other health subscriptions
 
 [Back to the start](../README.md)
 

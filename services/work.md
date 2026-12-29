@@ -1,4 +1,4 @@
-# Work, storage and websites
+# How to cancel LinkedIn Premium, Microsoft 365, Google One and other work subscriptions
 
 [Back to the start](../README.md)
 

@@ -1,4 +1,4 @@
-# TV, films and sport
+# How to cancel Netflix, Amazon Prime, Hulu, Disney+ and other TV subscriptions
 
 [Back to the start](../README.md)
 

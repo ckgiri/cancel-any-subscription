@@ -1,4 +1,4 @@
-# Games
+# How to cancel PlayStation Plus, Nintendo Switch Online and other game subscriptions
 
 [Back to the start](../README.md)
 

@@ -1,4 +1,4 @@
-# AI tools
+# How to cancel ChatGPT, Claude, Grok and other AI subscriptions
 
 [Back to the start](../README.md)
 

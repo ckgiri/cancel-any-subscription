@@ -1,4 +1,4 @@
-# When cancelling does not work
+# What to do when a company will not cancel your subscription
 
 [Back to the start](../README.md)
 

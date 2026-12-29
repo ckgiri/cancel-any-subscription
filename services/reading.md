@@ -1,4 +1,4 @@
-# News, books and creators
+# How to cancel Scribd, Medium, Patreon and other reading subscriptions
 
 [Back to the start](../README.md)
 

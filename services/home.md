@@ -1,4 +1,4 @@
-# Shopping, delivery and home
+# How to cancel Uber One, Costco, Ring and Life360
 
 [Back to the start](../README.md)
 

@@ -1,4 +1,4 @@
-# Social and chat
+# How to cancel Discord Nitro, Snapchat+, Telegram Premium and X Premium
 
 [Back to the start](../README.md)
 

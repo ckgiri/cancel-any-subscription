@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/banner.svg" alt="Cancel Any Subscription: 103 services, step by step" width="100%"></p>
 
-<h1 align="center">How do I cancel this?</h1>
+<h1 align="center">How to cancel any subscription</h1>
 
-<p align="center">Steps and official links for 103 services, and what to do if they keep charging you.</p>
+<p align="center">Steps and official links for 103 services, such as Netflix, Amazon Prime, Adobe, ChatGPT and Tinder.<br>Also: what to do if they keep charging you.</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
@@ -148,6 +148,11 @@ All steps come from the companies' own help pages and were checked on **29 Decem
 Companies move their buttons often. If something looks different, trust the official page and [tell us](https://github.com/ckgiri/cancel-any-subscription/issues/new).
 
 This project has no connection to any of these companies. There are no affiliate links.
+
+## More free guides
+
+- [Scams explained](https://github.com/ckgiri/scams-explained): 100 scams and how to spot them
+- [Turn off AI training](https://github.com/ckgiri/turn-off-ai-training): stop apps from training AI on your data
 
 ## Help keep it right
 

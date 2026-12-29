@@ -1,4 +1,4 @@
-# Music
+# How to cancel Spotify, SoundCloud, Tidal and other music subscriptions
 
 [Back to the start](../README.md)
 

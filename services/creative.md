@@ -1,4 +1,4 @@
-# Design, photo and stock files
+# How to cancel Adobe, Canva, Envato and other design subscriptions
 
 [Back to the start](../README.md)
 

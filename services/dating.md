@@ -1,4 +1,4 @@
-# Dating
+# How to cancel Tinder, Bumble, Hinge and other dating subscriptions
 
 [Back to the start](../README.md)
 

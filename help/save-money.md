@@ -1,4 +1,4 @@
-# Pay for less
+# How to find forgotten subscriptions and pay less
 
 [Back to the start](../README.md)
 

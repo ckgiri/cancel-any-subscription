@@ -1,4 +1,4 @@
-# Learning
+# How to cancel Duolingo, Babbel, Quizlet and other learning subscriptions
 
 [Back to the start](../README.md)
 

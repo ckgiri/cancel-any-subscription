@@ -1,4 +1,4 @@
-# VPN, antivirus and passwords
+# How to cancel NordVPN, Norton, Surfshark and other VPN and antivirus subscriptions
 
 [Back to the start](../README.md)
 
