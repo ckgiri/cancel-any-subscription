@@ -47,6 +47,7 @@ Look at the receipt in your email or at your bank statement. Then cancel in that
 | **Apple** | iPhone: Settings → your name → Subscriptions → the subscription → Cancel Subscription. Or use [Apple's subscriptions page](https://account.apple.com/account/manage/section/subscriptions). [Help](https://support.apple.com/en-us/118428) |
 | **Google Play** | Open [your Google Play subscriptions](https://play.google.com/store/account/subscriptions) → the subscription → Cancel subscription. [Help](https://support.google.com/googleplay/answer/7018481) |
 | **PayPal** | Settings → Payments → automatic payments → the company → cancel. Then cancel with the company too. [Help](https://www.paypal.com/us/cshelp/article/what-is-an-automatic-payment-and-how-do-i-update-or-cancel-one-help240) |
+| **UPI Autopay (India)** | Your UPI app, for example Google Pay or PhonePe. See [the steps](help/problems.md#upi-autopay-in-india). Then cancel with the company too |
 | **PlayStation** | [Account Management](https://www.playstation.com/acct/management) → Subscription → Cancel. [Help](https://www.playstation.com/en-us/support/store/cancel-ps-store-subscription/) |
 | **Your phone, internet or TV company** | Your account with that company |
 | **The service itself** | [Find it in the list](#all-103-services) |
