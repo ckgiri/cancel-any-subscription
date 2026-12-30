@@ -2,7 +2,7 @@
 
 [Back to the start](../README.md)
 
-**On this page:** [There is no cancel button](#there-is-no-cancel-button) · [A message you can copy](#a-message-you-can-copy) · [They still charge me](#they-still-charge-me) · [Your rights](#your-rights)
+**On this page:** [There is no cancel button](#there-is-no-cancel-button) · [A message you can copy](#a-message-you-can-copy) · [They still charge me](#they-still-charge-me) · [UPI Autopay in India](#upi-autopay-in-india) · [Your rights](#your-rights)
 
 ## There is no cancel button
 
@@ -43,6 +43,20 @@ Thank you,
 
 > Stopping a payment does not always end the contract. If you signed up for 12 months, you may still owe the rest. Cancel with the company as well.
 
+## UPI Autopay in India
+
+Many apps in India take the monthly payment through UPI. You can stop it in the UPI app you used to approve it.
+
+| UPI app | Steps |
+|---|---|
+| **Google Pay** | Profile picture → Autopay → Live → pick the payment → Cancel autopay → enter your UPI PIN. [Help](https://support.google.com/pay/india/answer/10840624?hl=en) |
+| **PhonePe** | Profile → Autopay Settings → pick the payment → delete it. [Help](https://www.phonepe.com/blog/trust-and-safety/how-to-identify-fraudulent-subscription-mandates/) |
+
+- **Check that it worked.** In Google Pay, look at the status in the Live tab.
+- **Only need a break?** Both apps also let you pause a payment.
+- **Is it for a loan?** Google Pay cannot cancel those. Ask the lender.
+- **Cancel with the company as well.** Stopping the payment may not end the subscription.
+
 ## Your rights
 
 | Where you live | Good to know | Get help |
@@ -60,4 +74,6 @@ This is general information. It is not legal advice.
 - [Crowell: what happened to the US click to cancel rule](https://www.crowell.com/en/insights/client-alerts/clicking-all-the-right-boxes-ftc-moves-to-revive-click-to-cancel-rule-following-eighth-circuit-vacatur)
 - [Directive (EU) 2023/2673, the withdrawal button](https://eur-lex.europa.eu/eli/dir/2023/2673/oj/eng)
 - [Legal 500: the new UK subscription rules](https://www.legal500.com/intelligence/united-kingdom/consumer-protection/new-uk-subscription-contracts-regime-ready-to-go-on-1-january-2027)
+- [Google Pay: manage recurring payments](https://support.google.com/pay/india/answer/10840624?hl=en)
+- [PhonePe: checking and deleting Autopay payments](https://www.phonepe.com/blog/trust-and-safety/how-to-identify-fraudulent-subscription-mandates/)
 - [Citizens Advice: cancelling a service](https://www.citizensadvice.org.uk/consumer/changed-your-mind/cancelling-a-service-youve-arranged/)
